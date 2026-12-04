@@ -1,0 +1,7 @@
+[project]
+name = "equipment-fault-isolation-planner"
+description = "Service bench fault isolation planning"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
